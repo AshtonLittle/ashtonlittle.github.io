@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ashton Little">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2229"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a414e"/>
+      <stop offset="100%" stop-color="#1f232b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="url(#border)" stroke-width="1.5"/>
+  <g fill="none" stroke="#f8fafc" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 42.5 L21 21.5 L31 42.5"/>
+    <line x1="14.5" y1="36.5" x2="27.5" y2="36.5" stroke-width="4.2"/>
+    <path d="M38.5 21.5 V42.5 H53"/>
+  </g>
+</svg>
