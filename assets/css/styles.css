@@ -1,0 +1,260 @@
+:root {
+    --bg-page: #f9f9f9;
+    --bg-surface: #fff;
+    --text-primary: #333;
+    --text-heading: #222;
+    --text-nav: #555;
+    --text-muted: #666;
+    --text-subtle: #595959;
+    --text-footer: #595959;
+    --accent: #0066cc;
+    --border-nav: #eaeaea;
+    --border-subtle: #eee;
+}
+
+/* Global Styles */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-page);
+}
+
+/* Accessibility */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--accent);
+    color: #fff;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    left: 0.75rem;
+    top: 0.75rem;
+    border-radius: 4px;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+/* Navigation */
+nav {
+    background-color: var(--bg-surface);
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-nav);
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-nav);
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+
+nav a:hover,
+nav a.active {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Layout */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--text-footer);
+    font-size: 0.9rem;
+}
+
+/* About / Profile Page */
+.profile-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--bg-surface);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+}
+
+.profile-header h1 {
+    margin: 0.5rem 0 0.2rem 0;
+    font-size: 2rem;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.location {
+    font-size: 0.9rem;
+    color: var(--text-subtle);
+    margin-bottom: 1rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+}
+
+.social-icon {
+    width: 24px;
+    height: 24px;
+    fill: var(--text-nav);
+    transition: fill 0.2s ease;
+}
+
+.social-links a:hover .social-links a {
+    display: inline-flex;
+    align-items: center;
+}
+
+.social-icon {
+    fill: var(--accent);
+}
+
+.section {
+    background: var(--bg-surface);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.section h2 {
+    border-bottom: 2px solid var(--border-subtle);
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+ul.skills-list {
+    columns: 2;
+    -webkit-columns: 2;
+    -moz-columns: 2;
+    padding-left: 20px;
+}
+
+ul.skills-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* Projects Page */
+main > h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.project-card {
+    background: var(--bg-surface);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--accent);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.project-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--text-heading);
+    margin: 0;
+}
+
+.project-role {
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.project-date {
+    color: var(--text-subtle);
+    font-size: 0.85rem;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.project-details ul {
+    padding-left: 20px;
+}
+
+.project-details li {
+    margin-bottom: 0.5rem;
+}
+
+.tech-stack {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--text-nav);
+    font-weight: 500;
+}
+
+.tech-tag {
+    background-color: var(--border-subtle);
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-right: 5px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+    ul.skills-list {
+        columns: 1;
+        -webkit-columns: 1;
+        -moz-columns: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .social-icon {
+        transition: none;
+    }
+}
