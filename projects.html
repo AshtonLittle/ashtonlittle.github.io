@@ -41,77 +41,185 @@
     <main id="main-content" class="container">
         <h1>Recent Projects & Experience</h1>
 
-        <article class="project-card">
-            <div class="project-header">
-                <h2 class="project-title">Automated Prediction Market Trading Engine</h2>
-                <span class="project-role">Lead Developer</span>
-                <div class="project-date">Recent Project</div>
-            </div>
-            <div class="project-details">
-                <p><strong>Key Achievement:</strong> Developed and deployed a high-performance automated trading system that maintained a 0.45% Expected Value (EV) per trade over a high-volume sample size (200+ trades).</p>
-                <ul>
-                    <li><strong>Backend Architecture:</strong> Engineered backend to interface with the Polymarket CLOB (Central Limit Order Book) API, handling real-time order placement and portfolio synchronization.</li>
-                    <li><strong>Real-Time Performance:</strong> Utilized asynchronous programming (Python) to monitor live WebSocket feeds, ensuring sub-second response times to market volatility.</li>
-                    <li><strong>Risk Management:</strong> Implemented custom logic to calculate slippage, manage liquidity constraints, and automate Stop-Loss protocols to protect capital.</li>
-                    <li><strong>Reliability:</strong> Designed a comprehensive logging system to track execution errors, network latency, and API rate-limiting, ensuring high uptime.</li>
-                    <li><strong>Analytics:</strong> Built a custom reporting suite to track ROI metrics and win/loss ratios. Achieved an 85.58% win rate across 215 closed trades by optimizing entry triggers based on real-time data.</li>
-                </ul>
-                <div class="tech-stack">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">REST APIs</span>
-                    <span class="tech-tag">WebSockets</span>
-                    <span class="tech-tag">Algorithmic Trading</span>
-                    <span class="tech-tag">Data Analysis</span>
-                </div>
-            </div>
-        </article>
+        <section class="projects-section" aria-labelledby="projects-heading">
+            <h2 id="projects-heading" class="section-heading">Technical Projects</h2>
 
-        <article class="project-card">
-            <div class="project-header">
-                <h2 class="project-title">Media Production Pipeline & Operations</h2>
-                <span class="project-role">Co-Founder & Operations Lead at Windworks Productions</span>
-                <div class="project-date">September 2025 - Present</div>
-            </div>
-            <div class="project-details">
-                <p>Co-founded a regional media production service in Fredericton, managing end-to-end business operations.</p> 
-                <ul>
-                    <li><strong>Pipeline Architecture:</strong> Architected a streamlined digital post-processing and asset-management pipeline to optimize fast delivery for high-resolution media.</li>
-                    <li><strong>Operations:</strong> Managed budgeting, equipment procurement, and pricing strategies to ensure sustainable growth.</li>
-                    <li><strong>Client Management:</strong> Directed client acquisition and relationship management, ensuring high-quality asset delivery.</li>
-                </ul>
-                <div class="tech-stack">
-                    <span class="tech-tag">Adobe Premiere Pro</span>
-                    <span class="tech-tag">Adobe After Effects</span>
-                    <span class="tech-tag">Adobe Photoshop</span>
-                    <span class="tech-tag">Adobe Lightroom</span>
-                    <span class="tech-tag">Private Cloud Infrastructure</span> 
-                    <span class="tech-tag">Digital Asset Management</span>
-
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Concealed: Vision Transformer Obfuscation</h3>
+                    <span class="project-role">Hackathon Team Developer</span>
+                    <div class="project-date">September 2026</div>
                 </div>
-            </div>
-        </article>
-
-        <article class="project-card">
-            <div class="project-header">
-                <h2 class="project-title">Knowledge Base Digitization & Wiki POC</h2>
-                <span class="project-role">Visitor Information Counsellor at Harvey Visitor Centre</span>
-                <div class="project-date">Seasonal (2021, 2022, 2024)</div>
-            </div>
-            <div class="project-details">
-                <p>Managed daily operations while identifying and executing technical improvements for the center.</p> 
-                <ul>
-                    <li><strong>Wiki Implementation:</strong> Architected a Proof of Concept for a localized Wiki using WordPress frameworks to centralize regional knowledge and streamline information retrieval.</li>
-                    <li><strong>Digital Archiving:</strong> Digitized and archived historical records by scanning and categorizing physical documents, ensuring preservation of regional heritage data.</li>
-                    <li><strong>Logistics:</strong> Managed site logistics, including opening/closing protocols and POS operations.</li>
-                </ul>
-                <div class="tech-stack">
-                    <span class="tech-tag">WordPress</span>
-                    <span class="tech-tag">Digital Archiving</span>
-                    <span class="tech-tag">Information Retrieval</span>
-                    <span class="tech-tag">Sales</span>
+                <div class="project-details">
+                    <p>Built with a team during the 2026 HackAtlantic hackathon: an adversarial image and video obfuscation system that trains a compact, ONNX-native neural network to disrupt Vision Transformers (SigLIP, CLIP, DINOv2, ConvNeXt) in real time with visually imperceptible perturbations.</p>
+                    <ul>
+                        <li><strong>Generator Architecture:</strong> Built a ~1.8M-parameter U-Net generator with a 2D-DCT stem, ConvNeXt depthwise blocks, and 16&times;16 spatial-reduction attention for sub-10ms GPU inference and automated ONNX, INT8, and TorchScript export.</li>
+                        <li><strong>Perceptual Stealth & Robustness:</strong> Engineered YCbCr chrominance damping, scale-invariant texture masking, and a Differentiable EOT training loop (DiffJPEG, multi-scale resize, VLM tile cropping) to scramble ViT features without visible artifacts.</li>
+                        <li><strong>Distributed GPU Training:</strong> Created a multi-account Snowflake SPCS CLI to shard datasets, orchestrate parallel cloud GPU runs, and merge checkpoints via Validation-Weighted Model Soup.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">ONNX</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">Snowflake</span>
+                        <span class="tech-tag">Distributed Training</span>
+                    </div>
+                    <div class="project-links">
+                        <a class="project-link" href="https://github.com/AshtonLittle/Concealed" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                    </div>
                 </div>
-            </div>
-        </article>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">LoopLM: RLM Implementation</h3>
+                    <span class="project-role">Lead Developer</span>
+                    <div class="project-date">February 2026</div>
+                </div>
+                <div class="project-details">
+                    <p>Built an open-source implementation of the Recursive Language Model (RLM) architecture based on MIT CSAIL's research paper, "Recursive Language Models: Solving the Context Window Problem."</p>
+                    <ul>
+                        <li><strong>Architecture:</strong> Shifted long-context processing from fixed attention windows to inference-time computation, providing the model with a programmatic Python environment to inspect large inputs.</li>
+                        <li><strong>Recursive Execution:</strong> Enabled the model to write and execute Python code to recursively explore, slice, and analyze data in small, high-fidelity chunks.</li>
+                        <li><strong>Open-Source Delivery:</strong> Structured and published the implementation as a standalone repository to make the RLM approach accessible and reproducible.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Artificial Intelligence</span>
+                        <span class="tech-tag">Large Language Models</span>
+                        <span class="tech-tag">Inference-Time Compute</span>
+                    </div>
+                    <div class="project-links">
+                        <a class="project-link" href="https://github.com/AshtonLittle/LoopLM" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Automated Prediction Market Trading Engine</h3>
+                    <span class="project-role">Lead Developer</span>
+                    <div class="project-date">January 2026</div>
+                </div>
+                <div class="project-details">
+                    <p><strong>Key Achievement:</strong> Developed and deployed a high-performance automated trading system that maintained a 0.45% Expected Value (EV) per trade over a high-volume sample size (200+ trades).</p>
+                    <ul>
+                        <li><strong>Backend Architecture:</strong> Engineered backend to interface with the Polymarket CLOB (Central Limit Order Book) API, handling real-time order placement and portfolio synchronization.</li>
+                        <li><strong>Real-Time Performance:</strong> Utilized asynchronous programming (Python) to monitor live WebSocket feeds, ensuring sub-second response times to market volatility.</li>
+                        <li><strong>Risk Management:</strong> Implemented custom logic to calculate slippage, manage liquidity constraints, and automate Stop-Loss protocols to protect capital.</li>
+                        <li><strong>Reliability:</strong> Designed a comprehensive logging system to track execution errors, network latency, and API rate-limiting, ensuring high uptime.</li>
+                        <li><strong>Analytics:</strong> Built a custom reporting suite to track ROI metrics and win/loss ratios. Achieved an 85.58% win rate across 215 closed trades by optimizing entry triggers based on real-time data.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">REST APIs</span>
+                        <span class="tech-tag">WebSockets</span>
+                        <span class="tech-tag">Algorithmic Trading</span>
+                        <span class="tech-tag">Data Analysis</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="projects-section" aria-labelledby="experience-heading">
+            <h2 id="experience-heading" class="section-heading">Experience</h2>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Participant Management System (PMS) & Digital Systems</h3>
+                    <span class="project-role">Digital Systems at New Brunswick Adoption Foundation</span>
+                    <div class="project-date">May 2026 - August 2026</div>
+                </div>
+                <div class="project-details">
+                    <p>Architected and deployed a full-stack Participant Management System to replace a legacy Google Sheets and Apps Script workflow, delivering a secure, containerized platform for foundation staff.</p>
+                    <ul>
+                        <li><strong>Full-Stack Architecture:</strong> Engineered a Node.js and Express REST API with a single-page web frontend backed by PostgreSQL 15, replacing manual spreadsheets with structured participant tracking, interaction logging, reporting, and reminder workflows.</li>
+                        <li><strong>Database Design & Migration:</strong> Designed a relational PostgreSQL schema with admin-configurable custom fields (EAV pattern), built a legacy CSV database importer with reconciliation checks, and implemented database-wide data quality auditing.</li>
+                        <li><strong>Security & Concurrency:</strong> Implemented JWT authentication, role-based access control, confidentiality safeguards, and optimistic concurrency checks to prevent conflicting updates during simultaneous staff edits.</li>
+                        <li><strong>Infrastructure & Handover:</strong> Containerized the application, database, and Caddy reverse proxy (automated TLS/HTTP/3 and embedded public form routing) with Docker Compose, backed by automated CI tests and a complete operational documentation suite.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">Caddy</span>
+                        <span class="tech-tag">REST APIs</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Teaching Assistant</h3>
+                    <span class="project-role">Teaching Assistant at University of New Brunswick</span>
+                    <div class="project-date">January 2026 - April 2026</div>
+                </div>
+                <div class="project-details">
+                    <p>Supported undergraduate Software Engineering students at the University of New Brunswick through remote academic assistance and evaluation.</p>
+                    <ul>
+                        <li><strong>Technical Mentorship:</strong> Guided students through software engineering fundamentals, debugging workflows, and structured problem-solving.</li>
+                        <li><strong>Assessment & Feedback:</strong> Evaluated student submissions and provided constructive technical feedback to reinforce clean engineering practices.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Software Engineering</span>
+                        <span class="tech-tag">Code Review</span>
+                        <span class="tech-tag">Technical Communication</span>
+                        <span class="tech-tag">Mentorship</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Media Production Pipeline & Operations</h3>
+                    <span class="project-role">Co-Founder & Operations Lead at Windworks Productions</span>
+                    <div class="project-date">September 2025 - Present</div>
+                </div>
+                <div class="project-details">
+                    <p>Co-founded a regional media production service in Fredericton, managing end-to-end business operations.</p> 
+                    <ul>
+                        <li><strong>Pipeline Architecture:</strong> Architected a streamlined digital post-processing and asset-management pipeline to optimize fast delivery for high-resolution media.</li>
+                        <li><strong>Operations:</strong> Managed budgeting, equipment procurement, and pricing strategies to ensure sustainable growth.</li>
+                        <li><strong>Client Management:</strong> Directed client acquisition and relationship management, ensuring high-quality asset delivery.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Adobe Premiere Pro</span>
+                        <span class="tech-tag">Adobe After Effects</span>
+                        <span class="tech-tag">Adobe Photoshop</span>
+                        <span class="tech-tag">Adobe Lightroom</span>
+                        <span class="tech-tag">Private Cloud Infrastructure</span> 
+                        <span class="tech-tag">Digital Asset Management</span>
+
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Knowledge Base Digitization & Wiki POC</h3>
+                    <span class="project-role">Visitor Information Counsellor at Harvey Visitor Centre</span>
+                    <div class="project-date">Seasonal (2021, 2022, 2024)</div>
+                </div>
+                <div class="project-details">
+                    <p>Managed daily operations while identifying and executing technical improvements for the center.</p> 
+                    <ul>
+                        <li><strong>Wiki Implementation:</strong> Architected a Proof of Concept for a localized Wiki using WordPress frameworks to centralize regional knowledge and streamline information retrieval.</li>
+                        <li><strong>Digital Archiving:</strong> Digitized and archived historical records by scanning and categorizing physical documents, ensuring preservation of regional heritage data.</li>
+                        <li><strong>Logistics:</strong> Managed site logistics, including opening/closing protocols and POS operations.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <span class="tech-tag">WordPress</span>
+                        <span class="tech-tag">Digital Archiving</span>
+                        <span class="tech-tag">Information Retrieval</span>
+                        <span class="tech-tag">Sales</span>
+                    </div>
+                </div>
+            </article>
+        </section>
 
     </main>
 
